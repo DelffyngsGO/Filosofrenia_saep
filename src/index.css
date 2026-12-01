@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brand: #3C64A9;
+  --color-brand-dark: #2F4F8F;
+}
+
+* {
+  outline: none;
+}
